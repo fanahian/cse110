@@ -1,0 +1,30 @@
+import java.util.Scanner;
+//palindrome
+public class course2 {
+    public static void main(String[] args) {
+    String st = "markram";
+    int j=st.length()-1;
+    int i=0;
+    boolean flag = false;
+    while(i<j){
+        if(st.charAt(i)==st.charAt(j)){
+            flag=true;
+            i++;
+            j--;
+            
+        }
+        else{
+            flag=false;
+            break;
+        }
+    }
+    
+    if(flag){     
+        System.out.println("palindrom");
+    }
+    else{
+        System.out.println("not palindrome");
+    }
+
+    }
+}
